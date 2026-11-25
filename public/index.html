@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kanghomil</title>
+    <meta name="description" content="Kanghomil on Bandcamp and @ipumpkafka on YouTube.">
+    <meta property="og:site_name" content="Kanghomil">
+    <meta property="og:title" content="Kanghomil">
+    <meta property="og:description" content="Kanghomil on Bandcamp and @ipumpkafka on YouTube.">
+    <style>
+      body {
+        margin: 1.5rem;
+        background: #fff;
+        color: #252321;
+        font: 1.125rem/1.5 Georgia, "Times New Roman", serif;
+      }
+
+      p {
+        margin: 0 0 0.375rem;
+        overflow-wrap: anywhere;
+      }
+
+      a {
+        color: #254b73;
+        text-underline-offset: 0.15em;
+      }
+
+      a:visited {
+        color: #604772;
+      }
+
+      :is(a, textarea, button):focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 3px;
+      }
+
+      .guestbook {
+        max-width: 30rem;
+        margin-top: 2.25rem;
+      }
+
+      .guestbook h2 {
+        margin: 0 0 0.5rem;
+        font-size: 1.25rem;
+        font-weight: normal;
+      }
+
+      .note-entry {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.5rem;
+      }
+
+      .guestbook textarea,
+      .guestbook button {
+        box-sizing: border-box;
+        border: 1px solid #827b73;
+        border-radius: 0.125rem;
+        background: #fff;
+        color: inherit;
+        font: inherit;
+      }
+
+      .guestbook textarea {
+        flex: 1;
+        min-width: 0;
+        padding: 0.5rem 0.625rem;
+        resize: vertical;
+      }
+
+      .guestbook textarea::placeholder {
+        color: #655e57;
+        opacity: 1;
+      }
+
+      .guestbook button {
+        padding: 0.5rem 0.75rem;
+        cursor: pointer;
+      }
+
+      .guestbook button:hover:enabled {
+        background: #f5f3f0;
+      }
+
+      .guestbook button:disabled {
+        opacity: 0.55;
+        cursor: default;
+      }
+
+      .guestbook time {
+        color: #655e57;
+        font-size: 0.9375rem;
+      }
+
+      .recent-notes {
+        margin-top: 1.5rem;
+      }
+
+      .recent-notes ol {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .recent-notes li {
+        padding: 0.625rem 0;
+        border-top: 1px solid #dedad5;
+      }
+
+      .recent-notes li p {
+        margin-bottom: 0;
+        white-space: pre-wrap;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p>music : <a href="https://bandcamp.com/kanghomil">bandcamp.com/kanghomil</a></p>
+      <p>YouTube : <a href="https://www.youtube.com/@ipumpkafka">www.youtube.com/@ipumpkafka</a></p>
+      <section class="guestbook" aria-label="Guestbook">
+        <form id="note-form" action="/api/notes" method="post">
+          <div class="note-entry">
+            <textarea id="note-text" name="text" rows="2" maxlength="500" placeholder="leave a note for everyone to see" aria-label="leave a note for everyone to see" required></textarea>
+            <button type="submit" disabled>post</button>
+          </div>
+          <p id="note-feedback" role="status"></p>
+        </form>
+        <section class="recent-notes" aria-labelledby="recent-notes-heading">
+          <h2 id="recent-notes-heading">Recent notes</h2>
+          <p id="notes-state" role="status"></p>
+          <ol id="note-list" role="list"></ol>
+        </section>
+        <noscript><p>Enable JavaScript to read and post notes.</p></noscript>
+      </section>
+    </main>
+    <script type="module" src="./notes.js"></script>
+  </body>
+</html>
