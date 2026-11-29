@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11100f">
+    <meta name="description" content="Pumping Lemmas, an independent webzine.">
+    <title>Pumping Lemmas — Webzine</title>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="home-link" href="/">← kanghomil</a>
+      <p class="eyebrow">INDEPENDENT WEBZINE · PLACEHOLDER ISSUE</p>
+      <h1>pumping lemmas</h1>
+    </header>
+
+    <main class="reader">
+      <div class="book-wrap">
+        <div class="book" id="book" role="region" aria-label="Pumping Lemmas magazine">
+          <div class="spread-turn" id="spread-turn">
+            <div class="spread-face spread-face--front" id="spread-front">
+              <article class="page page--left" id="front-left"></article>
+              <article class="page page--right" id="front-right"></article>
+            </div>
+            <div class="spread-face spread-face--back" id="spread-back" aria-hidden="true">
+              <article class="page page--left" id="back-left"></article>
+              <article class="page page--right" id="back-right"></article>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="reader-controls" aria-label="Magazine pages">
+        <button id="previous-page" type="button" aria-label="Go to previous page">← previous</button>
+        <p id="page-number" aria-live="polite">01 / 06</p>
+        <button id="next-page" type="button" aria-label="Go to next page">next →</button>
+      </nav>
+      <p class="reader-hint">Click a page, use ← →, or swipe to turn the pages.</p>
+    </main>
+
+    <footer class="site-footer">
+      <p>Replace the sample copy and image panels with the real issue content.</p>
+    </footer>
+
+    <template id="page-1">
+      <div class="page-content page-content--cover">
+        <p class="page-kicker">PUMPING LEMMAS · ISSUE 001</p>
+        <div>
+          <h2>Title of the first issue</h2>
+          <p class="page-deck">A short line introducing this issue goes here.</p>
+        </div>
+        <figure class="image-placeholder image-placeholder--cover">
+          <span>Cover image<br>replace with your artwork</span>
+        </figure>
+        <p class="page-folio">AUTUMN 2026 <span>01</span></p>
+      </div>
+    </template>
+
+    <template id="page-2">
+      <div class="page-content">
+        <p class="page-kicker">A NOTE FROM THE EDITORS</p>
+        <h2>Welcome to the webzine</h2>
+        <p class="page-copy">This is a placeholder for an introduction to the issue. Tell readers what brought these pages together, who made them, and what they might find here.</p>
+        <p class="page-copy">Keep paragraphs short and easy to replace. This page can also hold credits, a dedication, or a note about the project.</p>
+        <figure class="image-placeholder">
+          <span>Small image or illustration</span>
+        </figure>
+        <p class="page-folio"><span>02</span></p>
+      </div>
+    </template>
+
+    <template id="page-3">
+      <div class="page-content">
+        <p class="page-kicker">01 · FEATURE</p>
+        <h2>First story goes here</h2>
+        <p class="page-deck">A subtitle or pull quote can add a little context.</p>
+        <figure class="image-placeholder">
+          <span>Feature image 01</span>
+        </figure>
+        <p class="page-copy">Replace this sample paragraph with the opening of the first article. Add as much or as little text as the layout needs.</p>
+        <p class="page-folio"><span>03</span></p>
+      </div>
+    </template>
+
+    <template id="page-4">
+      <div class="page-content">
+        <p class="page-kicker">02 · CONVERSATION</p>
+        <h2>Second story goes here</h2>
+        <p class="page-copy">This page is ready for an interview, an essay, a photo story, or another short piece. Replace the heading and this text directly in the page template.</p>
+        <blockquote>“A memorable sentence from the story can sit here.”</blockquote>
+        <figure class="image-placeholder">
+          <span>Feature image 02</span>
+        </figure>
+        <p class="page-folio"><span>04</span></p>
+      </div>
+    </template>
+
+    <template id="page-5">
+      <div class="page-content">
+        <p class="page-kicker">03 · NOTES</p>
+        <h2>Third story goes here</h2>
+        <figure class="image-placeholder">
+          <span>Feature image 03</span>
+        </figure>
+        <p class="page-copy">Use this last inside page for a final article, a list, a review, or a visual piece. The image area can be replaced with a photograph or illustration.</p>
+        <p class="page-copy page-copy--small">Contributor name · Issue 001</p>
+        <p class="page-folio"><span>05</span></p>
+      </div>
+    </template>
+
+    <template id="page-6">
+      <div class="page-content page-content--back-cover">
+        <p class="page-kicker">PUMPING LEMMAS</p>
+        <div>
+          <h2>Until the next issue.</h2>
+          <p class="page-deck">A closing note, credits, or a link goes here.</p>
+        </div>
+        <figure class="image-placeholder image-placeholder--back">
+          <span>Back cover image or colophon</span>
+        </figure>
+        <p class="page-folio">THANK YOU FOR READING <span>06</span></p>
+      </div>
+    </template>
+
+    <noscript><p class="noscript-message">Enable JavaScript to turn the magazine pages.</p></noscript>
+  </body>
+</html>
