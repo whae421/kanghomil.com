@@ -85,8 +85,11 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
       "SELECT text, created_at AS createdAt FROM notes ORDER BY created_at DESC, id DESC LIMIT 3",
     ).all<Note>();
     return json({ notes: results });
-  } catch {
-    console.error("Guestbook database operation failed.");
+  } catch (error) {
+    console.error(
+      "Guestbook database operation failed:",
+      error instanceof Error ? error.message : error,
+    );
     return json({ error: "Notes are temporarily unavailable." }, 503);
   }
 }
