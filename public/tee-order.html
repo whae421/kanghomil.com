@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ggb tee</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <meta name="description" content="ggb tee order form">
+    <style>
+      body {
+        margin: 1.5rem;
+        background: #fff;
+        color: #252321;
+        font: 1.125rem/1.5 Georgia, "Times New Roman", serif;
+      }
+
+      a {
+        color: #254b73;
+        text-underline-offset: 0.15em;
+      }
+
+      a:visited {
+        color: #604772;
+      }
+
+      :is(a, input, textarea, select, button):focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 3px;
+      }
+
+      main {
+        max-width: 36rem;
+      }
+
+      h1,
+      h2,
+      p,
+      figure {
+        margin: 0;
+        font-size: inherit;
+        font-weight: normal;
+      }
+
+      h1 {
+        margin-bottom: 1rem;
+      }
+
+      .tee-photos {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem;
+      }
+
+      #form-status {
+        margin-top: 0.625rem;
+      }
+
+      .photo-placeholder {
+        display: grid;
+        place-items: center;
+        border: 1px solid #827b73;
+        text-align: center;
+      }
+
+      .photo-placeholder img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .tee-photos .photo-placeholder {
+        min-height: 12rem;
+      }
+
+      .order-section {
+        display: grid;
+        gap: 0.625rem;
+        margin-top: 1.25rem;
+      }
+
+      .order-section h2 {
+        margin-bottom: 0.125rem;
+      }
+
+      .size-chart {
+        min-height: 8rem;
+      }
+
+      label {
+        display: grid;
+        gap: 0.375rem;
+      }
+
+      .delivery-choice {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.5rem;
+      }
+
+      input,
+      textarea,
+      select,
+      button {
+        box-sizing: border-box;
+        width: 100%;
+        border: 1px solid #827b73;
+        border-radius: 0.125rem;
+        padding: 0.5rem 0.625rem;
+        background: #fff;
+        color: inherit;
+        font: inherit;
+      }
+
+      input[type="checkbox"] {
+        width: auto;
+        margin: 0.25rem 0 0;
+        padding: 0;
+      }
+
+      textarea {
+        min-height: 7rem;
+        resize: vertical;
+      }
+
+      button {
+        width: auto;
+        justify-self: center;
+        margin-top: 1.25rem;
+        padding-inline: 1rem;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #f5f3f0;
+      }
+
+      .back-link {
+        margin-top: 1.25rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>ggb tee</h1>
+      <section class="tee-photos" aria-label="티셔츠 사진">
+        <figure class="photo-placeholder">
+          <img src="/images/Artboard%201.png" alt="ggb tee 앞면">
+        </figure>
+        <figure class="photo-placeholder">
+          <img src="/images/Artboard%202.png" alt="ggb tee 뒷면">
+        </figure>
+      </section>
+
+      <form id="order-form">
+        <section class="order-section" aria-labelledby="buyer-heading">
+          <h2 id="buyer-heading">1. 주문자 정보</h2>
+          <label>
+            이름
+            <input name="name" autocomplete="name" required>
+          </label>
+          <label>
+            전화번호
+            <input name="phone" type="tel" autocomplete="tel" required>
+          </label>
+          <label>
+            주소
+            <input name="address" autocomplete="street-address" required>
+          </label>
+        </section>
+
+        <section class="order-section" aria-labelledby="size-heading">
+          <h2 id="size-heading">2. 사이즈</h2>
+          <figure class="photo-placeholder size-chart">
+            <img src="/images/tee%20size%20chart.png" alt="티셔츠 사이즈표, 단위 cm">
+          </figure>
+          <label>
+            원하는 사이즈
+            <select name="size" required>
+              <option value="" selected disabled>사이즈 선택</option>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+              <option>2XL</option>
+            </select>
+          </label>
+        </section>
+
+        <section class="order-section" aria-labelledby="comment-heading">
+          <h2 id="comment-heading">3. 좋게 감상평(선택) 남겨주시면 씨디도 같이 ...</h2>
+          <textarea name="comment" aria-label="감상평 (선택)"></textarea>
+        </section>
+
+        <section class="order-section" aria-labelledby="delivery-heading">
+          <h2 id="delivery-heading">4. 전달 방법</h2>
+          <label class="delivery-choice">
+            <input name="delivery" type="checkbox" value="택배">
+            <span>택배</span>
+          </label>
+          <label class="delivery-choice">
+            <input name="delivery" type="checkbox" value="직접 전달">
+            <span>커피 한 잔 사주시면 직접 들고 방문해서 전달해드립니다 아티스트와 담소를 나눌 수 있습니다(서울 내)</span>
+          </label>
+        </section>
+
+        <div class="order-section">
+          <p>입금은 토스뱅크 100016856969 강지호</p>
+          <p>들어주시고 관심 가져주셔서 정말 감사합니다</p>
+        </div>
+        <button type="submit">저장 및 전송</button>
+        <p id="form-status" role="status"></p>
+      </form>
+
+      <p class="back-link"><a href="/">← kanghomil</a></p>
+    </main>
+    <script>
+      const form = document.querySelector("#order-form");
+      const status = document.querySelector("#form-status");
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const order = new FormData(form);
+        const body = [
+          `이름: ${order.get("name")}`,
+          `전화번호: ${order.get("phone")}`,
+          `주소: ${order.get("address")}`,
+          `사이즈: ${order.get("size")}`,
+          `감상평: ${order.get("comment") || ""}`,
+          `전달 방법: ${order.getAll("delivery").join(", ") || "선택 안 함"}`,
+        ].join("\n");
+        const subject = encodeURIComponent("ggb tee order");
+        status.textContent = "메일 앱에서 주문 내용을 확인한 뒤 보내주세요.";
+        window.location.href = `mailto:kanghomil@icloud.com?subject=${subject}&body=${encodeURIComponent(body)}`;
+      });
+    </script>
+  </body>
+</html>
