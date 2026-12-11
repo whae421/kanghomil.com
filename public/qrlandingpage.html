@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Good Good Bird — kanghomil</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <meta name="description" content="Good Good Bird second album by kanghomil">
+    <style>
+      body {
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        min-height: 100svh;
+        margin: 0;
+        padding: 1.5rem;
+        background: #fff;
+        color: #252321;
+        font: 1.125rem/1.5 Georgia, "Times New Roman", serif;
+      }
+
+      a {
+        color: #254b73;
+        text-underline-offset: 0.15em;
+      }
+
+      a:visited {
+        color: #604772;
+      }
+
+      a:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 3px;
+      }
+
+      main {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+      }
+
+      figure {
+        width: min(72vw, 22rem);
+        margin: 0;
+      }
+
+      figure img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      nav {
+        display: grid;
+        gap: 1rem;
+      }
+
+      nav a {
+        display: flex;
+        align-items: center;
+        gap: 0.625rem;
+      }
+
+      nav img {
+        display: block;
+        width: 2rem;
+        height: 2rem;
+        object-fit: contain;
+      }
+
+      .note {
+        text-align: center;
+      }
+
+      .note h2,
+      .note p {
+        margin: 0;
+        font-size: inherit;
+        font-weight: normal;
+      }
+
+      .note .note-placeholder {
+        margin-top: 0.5rem;
+      }
+
+      footer {
+        margin-top: 2rem;
+        font-size: 70%;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <figure>
+        <img src="/images/good-good-bird-album.png" alt="Good Good Bird second album cover">
+      </figure>
+      <nav aria-label="음악 듣기">
+        <a href="https://kanghomil.bandcamp.com">
+          <img src="/images/bandcamp-logo.png" alt="">
+          <span>밴드캠프에서 듣기</span>
+        </a>
+        <a href="https://www.youtube.com/@ipumpkafka">
+          <img src="/images/youtube-logo.webp" alt="">
+          <span>유튜브에서 듣기</span>
+        </a>
+      </nav>
+      <section class="note" aria-labelledby="note-heading">
+        <h2 id="note-heading">note</h2>
+        <p class="note-placeholder">[문구 입력 예정]</p>
+      </section>
+    </main>
+    <footer>
+      <a href="/">&lt; kanghomil main page</a>
+    </footer>
+  </body>
+</html>
