@@ -49,7 +49,7 @@
       }
 
       figure {
-        width: min(72vw, 22rem);
+        width: min(64.8vw, 19.8rem);
         margin: 0;
       }
 
@@ -59,26 +59,38 @@
         height: auto;
       }
 
-      nav {
+      .listening {
         display: grid;
         gap: 1rem;
+        width: min(100%, 27rem);
+      }
+
+      nav {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1.2em;
+        width: 100%;
+        font-size: min(100%, calc(5.05vw - 2.43px));
       }
 
       nav a {
         display: flex;
         align-items: center;
-        gap: 0.625rem;
+        gap: 0.35em;
+        white-space: nowrap;
       }
 
       nav img {
         display: block;
-        width: 2rem;
-        height: 2rem;
+        width: 1.2em;
+        height: 1.2em;
         object-fit: contain;
       }
 
       .track-recommendation {
         margin: 0;
+        text-align: center;
         white-space: nowrap;
       }
 
@@ -119,24 +131,26 @@
       <figure>
         <img src="/images/good-good-bird-album.png" alt="Good Good Bird second album cover">
       </figure>
-      <nav aria-label="음악 듣기">
-        <a href="https://kanghomil.bandcamp.com/album/good-good-bird" onclick="gtag('event', 'bandcamp_click', { link_url: this.href });">
-          <img src="/images/bandcamp-logo.png" alt="">
-          <span>밴드캠프에서 듣기</span>
-        </a>
-        <a href="https://youtu.be/V7E3U8MaSpU?si=SZIeLM3baQa7aVPd" onclick="gtag('event', 'youtube_click', { link_url: this.href });">
-          <img src="/images/youtube-logo.webp" alt="">
-          <span>유튜브에서 듣기</span>
-        </a>
+      <div class="listening">
+        <nav aria-label="음악 듣기">
+          <a href="https://kanghomil.bandcamp.com/album/good-good-bird" onclick="gtag('event', 'bandcamp_click', { link_url: this.href });">
+            <img src="/images/bandcamp-logo.png" alt="">
+            <span>밴드캠프에서 듣기</span>
+          </a>
+          <a href="https://youtu.be/V7E3U8MaSpU?si=SZIeLM3baQa7aVPd" onclick="gtag('event', 'youtube_click', { link_url: this.href });">
+            <img src="/images/youtube-logo.webp" alt="">
+            <span>유튜브에서 듣기</span>
+          </a>
+        </nav>
         <p class="track-recommendation">한 곡만 들으시려면 3번 트랙을 추천드립니다!</p>
-      </nav>
+      </div>
       <section class="note" aria-labelledby="note-heading">
         <h2 id="note-heading">note</h2>
         <p class="note-placeholder">안녕하세요!<br>
           학교를 휴학하고 강호밀 이름으로<br>
           음악을 만들어보고 있는 강지호입니다.<br>
-          오늘 공연자분들과 특히 모임별을 너무 사랑해서,<br>
-          그런데 마침 최근 만든 앨범이 모임별의 영향을 많이 받은 것이라<br>
+          오늘 공연자분들과 특히 모임별을 너무 사랑하는데,<br>
+          마침 최근 만든 앨범이 모임별 영향을 많이 받은 것이라<br>
           아직 박자도 제대로 못 맞추고 그렇지만<br>
           제 음악을 홍보해보고 싶어졌습니다<br><br>
           아래에 메인페이지로 가면 제 정보가 더 있습니다<br>
