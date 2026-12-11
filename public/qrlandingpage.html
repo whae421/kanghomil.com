@@ -77,6 +77,16 @@
         object-fit: contain;
       }
 
+      .track-recommendation {
+        margin: 0;
+        white-space: nowrap;
+      }
+
+      .track-recommendation,
+      .note .note-placeholder {
+        font-size: min(100%, calc(4.18vw - 2px));
+      }
+
       .note {
         text-align: center;
       }
@@ -88,8 +98,14 @@
         font-weight: normal;
       }
 
+      .note h2 {
+        text-decoration: underline;
+        text-underline-offset: 0.15em;
+      }
+
       .note .note-placeholder {
-        margin-top: 0.5rem;
+        margin-top: 0.25rem;
+        text-align: left;
       }
 
       footer {
@@ -112,10 +128,20 @@
           <img src="/images/youtube-logo.webp" alt="">
           <span>유튜브에서 듣기</span>
         </a>
+        <p class="track-recommendation">한 곡만 들으시려면 3번 트랙을 추천드립니다!</p>
       </nav>
       <section class="note" aria-labelledby="note-heading">
         <h2 id="note-heading">note</h2>
-        <p class="note-placeholder">[문구 입력 예정]</p>
+        <p class="note-placeholder">안녕하세요!<br>
+          학교를 휴학하고 강호밀 이름으로<br>
+          음악을 만들어보고 있는 강지호입니다.<br>
+          오늘 공연자분들과 특히 모임별을 너무 사랑해서,<br>
+          그런데 마침 최근 만든 앨범이 모임별의 영향을 많이 받은 것이라<br>
+          아직 박자도 제대로 못 맞추고 그렇지만<br>
+          제 음악을 홍보해보고 싶어졌습니다<br><br>
+          아래에 메인페이지로 가면 제 정보가 더 있습니다<br>
+          감사합니다!!<br>
+          </p>
       </section>
     </main>
     <footer>
